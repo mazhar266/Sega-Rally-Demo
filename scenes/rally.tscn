@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/rally.gd" id="1_root"]
+[ext_resource type="Script" path="res://debug/harness.gd" id="2_harness"]
+[ext_resource type="Script" path="res://scripts/camera_rig.gd" id="3_camera"]
+[ext_resource type="Script" path="res://scripts/stage.gd" id="4_stage"]
+[ext_resource type="Shader" path="res://shaders/grade.gdshader" id="5_grade"]
+
+[sub_resource type="ShaderMaterial" id="Material_grade"]
+shader = ExtResource("5_grade")
+
+[node name="Rally" type="Node3D"]
+script = ExtResource("1_root")
+
+[node name="Harness" type="Node" parent="."]
+script = ExtResource("2_harness")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+size = Vector2i(1440, 810)
+render_target_update_mode = 4
+use_hdr_2d = true
+
+[node name="Stage" type="Node3D" parent="SubViewport"]
+script = ExtResource("4_stage")
+
+[node name="Cam" type="Camera3D" parent="SubViewport"]
+script = ExtResource("3_camera")
+
+[node name="Post" type="CanvasLayer" parent="."]
+
+[node name="Grade" type="ColorRect" parent="Post"]
+material = SubResource("Material_grade")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

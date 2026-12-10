@@ -1,0 +1,8 @@
+# Godot writes LF line endings on every platform: keep the working copy that way too, whatever
+# the machine's core.autocrlf says
+* text=auto eol=lf
+# Binary assets, never handled as text
+*.bin binary
+*.glb binary
+*.png binary
+*.wav binary

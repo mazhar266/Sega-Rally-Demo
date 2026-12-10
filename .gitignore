@@ -1,0 +1,4 @@
+# Godot's cache (imported assets, shader cache, editor state)
+.godot/
+# Python bytecode of the helper scripts
+__pycache__/
