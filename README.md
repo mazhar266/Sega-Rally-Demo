@@ -86,7 +86,7 @@ tools/verify/shoot.sh drive at=45,245,305,605 keys=throttle:45-244,steer_left:24
   millimetres in position). They are the three.js build's own; y is the height the ride gives today.
 
   | Frame | x | y | z | yaw | speed (m/s) |
-  | --- | --- | --- | --- | --- | --- | --- |
+  | --- | --- | --- | --- | --- | --- |
   | 45 | -13.6069 | -0.1269 | -41.8399 | 1.5568 | 0.0709 |
   | 245 | 39.6640 | 3.6841 | -43.4002 | 1.5568 | 17.8294 |
   | 305 | 44.8868 | 5.5666 | -42.6639 | 1.7689 | 3.6929 |
